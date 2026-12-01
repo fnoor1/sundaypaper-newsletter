@@ -435,6 +435,7 @@
   letter-spacing: .035em;
   color: #365340;
 }
+.standings-ledger tbody tr:first-child > * { background:#ffc19b; color:#172a21; font-weight:700; }
 .standings-ledger .narrow-heading { display:none; }
 @media (max-width:360px) {
   .standings-ledger { table-layout:fixed; }
