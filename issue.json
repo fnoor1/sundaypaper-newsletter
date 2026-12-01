@@ -1,14 +1,14 @@
 {
   "league": "First Take $2026",
   "season": 2026,
-  "week": 11,
-  "title": "The Free Win",
-  "results_final": true,
-  "final_evidence": "ESPN marked all 13 Week 11 NFL games completed. Sleeper’s last_scored_leg was 11. All ten Week 11 submitted lineups reconcile to their final totals and 110 lineup sums reconcile across Weeks 1–11. Five final Week 11 pairings yield a league total of 55 wins and 55 losses through eleven weeks.",
+  "week": 12,
+  "title": "Send the Next No. 1.",
   "pages": 8,
+  "results_final": true,
+  "final_evidence": "All 16 NFL games final. Ten submitted Sleeper Week 12 starter sums match. Five final pairings and 60 regular-season league games through Week 12.",
   "receipts_count": 4,
-  "forecast_updated_at": "2026-11-24T15:59:23.084870+00:00",
-  "forecast_model": "dynamic rolling waivers",
   "receipt_layout": "inline",
-  "reader_revision": "week11-mobile-review1"
+  "forecast_updated_at": "2026-12-01T05:18:11.980564+00:00",
+  "forecast_model": "rolling waiver priority",
+  "reader_revision": "week12-astra-mobile1"
 }

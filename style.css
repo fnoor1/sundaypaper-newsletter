@@ -402,3 +402,47 @@
   .comparison-drawer { border-color: #bcae9b; }
   .comparison-drawer > summary { color: #8b3b16; }
 }
+
+/* Week 12 takes its colors from the printed cover. */
+:root { --black:#101a16; --paper:#f4ebd8; --orange:#ff723a; --panel:#163029; --muted:#b8c8b7; --line:#455548; }
+.data-ledger { border-collapse:collapse; inline-size:100%; font: .875rem/1.35 Arial,sans-serif; font-variant-numeric:tabular-nums; color:#172820; margin: .6rem 0 1rem; }
+.data-ledger caption { font:italic 1rem Georgia,serif; text-align:start; padding-block:.5rem; }
+.data-ledger :is(th,td) { border-block-end:1px solid #b9b5a4; padding:.5rem .25rem; text-align:end; }
+.data-ledger th[scope=row], .data-ledger thead th:first-child { text-align:start; }
+.data-ledger thead th { text-transform:uppercase; font-size:.7rem; letter-spacing:.04em; color:#3f5242; }
+.data-ledger tbody tr:nth-child(even) { background:#e6e5d1; }
+.story-body .source-note { font: .83rem/1.5 Arial,sans-serif; color:#415342; }
+.stat-scroll { max-inline-size:100%; }
+.calendar-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:1rem; }
+.calendar-grid h4, .box-scores h5 { margin:1rem 0 .5rem; font:700 1.2rem Georgia,serif; }
+.calendar-grid ul { list-style:none; margin:0 0 1rem; padding:0; }
+.calendar-grid li { border-block-end:1px solid #b9b5a4; padding:.55rem 0; font: .9rem/1.4 Arial,sans-serif; }
+.calendar-grid li span { color:#556052; }
+.box-scores { padding-inline:.35rem; }
+.inline-receipts .receipt-date { font:700 .69rem/1.35 Arial,sans-serif; color:#5d4b3a; letter-spacing:.025em; margin:.2rem 0 .55rem; }
+.inline-receipts .receipt-result { font:700 .85rem/1.4 Arial,sans-serif; border-block-start:1px solid #b9b5a4; padding-block-start:.55rem; margin:.55rem 0; }
+.receipt-top .receipt-number { color:#244737; }
+@media(max-width:850px){
+ .data-ledger { font-size:clamp(.7rem,3.4vw,.87rem); }
+ .data-ledger :is(th,td) { padding:.48rem .12rem; }
+ .data-ledger thead th { font-size:.62rem; letter-spacing:0; }
+ .calendar-grid { gap:.75rem; }
+ .story-body .comparison-drawer > summary { color:#2a4837; }
+}
+.story-body .column-byline {
+  margin: 0 0 .85rem;
+  font: 700 .74rem/1.35 Arial,sans-serif;
+  letter-spacing: .035em;
+  color: #365340;
+}
+.standings-ledger .narrow-heading { display:none; }
+@media (max-width:360px) {
+  .standings-ledger { table-layout:fixed; }
+  .standings-ledger .wide-heading { display:none; }
+  .standings-ledger .narrow-heading { display:inline; }
+  .standings-ledger thead th:nth-child(1) { width:23%; }
+  .standings-ledger thead th:nth-child(2) { width:11%; }
+  .standings-ledger thead th:nth-child(3) { width:26%; }
+  .standings-ledger thead th:nth-child(4) { width:22%; }
+  .standings-ledger thead th:nth-child(5) { width:18%; }
+}
