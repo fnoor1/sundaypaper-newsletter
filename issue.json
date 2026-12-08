@@ -1,14 +1,14 @@
 {
   "league": "First Take $2026",
   "season": 2026,
-  "week": 12,
-  "title": "Send the Next No. 1.",
+  "week": 13,
+  "title": "Gianni by 2.32.",
   "pages": 8,
   "results_final": true,
-  "final_evidence": "All 16 NFL games final. Ten submitted Sleeper Week 12 starter sums match. Five final pairings and 60 regular-season league games through Week 12.",
+  "final_evidence": "All 14 NFL Week 13 games final. All 100 submitted starter scores reconcile to five final Sleeper matchups. Standings reconcile to 65 games.",
   "receipts_count": 4,
   "receipt_layout": "inline",
-  "forecast_updated_at": "2026-12-01T05:18:11.980564+00:00",
+  "forecast_updated_at": "2026-12-08T16:29:07.497091+00:00",
   "forecast_model": "rolling waiver priority",
-  "reader_revision": "week12-astra-mobile5"
+  "reader_revision": "week13-first-proof"
 }
