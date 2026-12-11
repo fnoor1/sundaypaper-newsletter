@@ -1,0 +1,4 @@
+@font-face{font-family:Anton;src:url(/stadium/anton.woff2) format('woff2');font-display:swap}
+:root{--stadium:#080d0f;--ivory:#fdf3e6;--orange:#fe752a;--charcoal:#1c2225;--hair:#404345;--ash:#c8c3bc;--display:Anton,'Arial Narrow',sans-serif;accent-color:var(--orange);caret-color:currentColor}
+::selection{color:var(--stadium);background:var(--orange)}
+:focus-visible{outline:3px solid var(--orange);outline-offset:3px}

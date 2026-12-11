@@ -1,0 +1,19 @@
+:root{--black:var(--stadium);--paper:var(--ivory);--panel:var(--charcoal);--muted:var(--ash);--line:var(--hair)}
+.topbar{background:var(--black);border-color:var(--hair);color:var(--paper)}
+.topbar .brand,.topbar .phone-brand,.topbar .phone-archive{color:var(--paper)}
+.topbar .phone-brand,.topbar .full-brand{font-family:var(--display);font-weight:400;letter-spacing:.015em}
+.topbar .phone-brand{font-size:20px}
+.topbar .brand small,.topbar .season-link{color:var(--orange)}
+.topbar .download{color:var(--black);background:var(--orange);border-color:var(--orange)}
+.topbar :focus-visible{outline:2px solid var(--paper)}
+#reading-progress{background:var(--orange)}
+.story-body p{line-height:1.58;text-wrap:pretty}
+.data-ledger{color:var(--black)}
+.data-ledger tbody tr:nth-child(even){background:#f4e5d4}
+.data-ledger thead th,.story-body .source-note,.calendar-grid li span{color:#514943}
+@media(max-width:850px){
+ .phone-chapters:not([open]){border-color:#b5aa9f}
+ .phone-chapters>summary{min-height:48px}
+ #chapter-position{color:#514943}
+ .story-preview{padding-inline:.5rem}
+}
