@@ -1,0 +1,19 @@
+.mast .latest-issue:last-child {
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  min-height:44px;
+  padding:0 14px;
+  background:var(--orange);
+  color:var(--ink);
+  font-weight:750;
+  border-radius:4px;
+}
+.mast .latest-issue:hover {background:var(--paper)}
+.mast .latest-issue:focus-visible {outline:2px solid var(--paper);outline-offset:3px}
+@media(max-width:360px){
+  .mast .latest-issue:last-child {padding-inline:9px}
+}
+@media(max-width:310px){
+  .mast>div {flex-wrap:wrap;padding-block:8px}
+}
