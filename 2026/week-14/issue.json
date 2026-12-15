@@ -6,17 +6,17 @@
   "pages": 8,
   "results_final": true,
   "final_evidence": "All 15 NFL games final. All 140 starter totals reconciled across 70 regular-season matchups. Sleeper confirmed the six playoff teams, both byes and the two opening games.",
-  "receipts_count": 4,
+  "receipts_count": 5,
   "receipt_layout": "inline",
   "forecast_updated_at": "2026-12-15T10:42:36.490176-05:00",
   "forecast_model": "Current rosters, league scoring and RotoWire projections via Sleeper",
-  "reader_revision": "week14-newspaper",
+  "reader_revision": "week14-finale",
   "standings_page": 1,
   "clinched": 6,
   "desk": {
     "headline": "THE LAST",
     "emphasis": "SIX.",
-    "deck": "Raif scored 190.44 and went home. Farhan won by 3.10 and gets a bye. The six playoff teams and our pick to win it all.",
+    "deck": "Raif scored 190.44 and went home. Four farewells, six contenders and a shot at three straight titles.",
     "alt": "Six gloved hands reach for one gold championship ring in the snow.",
     "cta": "Read Week 14",
     "lead": 1,
@@ -24,5 +24,6 @@
     "page1": 5,
     "title2": "Kamar scored 156.94 with a zero",
     "page2": 4
-  }
+  },
+  "print_pages": 9
 }
