@@ -1,14 +1,28 @@
 {
   "league": "First Take $2026",
   "season": 2026,
-  "week": 13,
-  "title": "Gianni by 2.32.",
+  "week": 14,
+  "title": "The Last Six",
   "pages": 8,
   "results_final": true,
-  "final_evidence": "All 14 NFL Week 13 games final. All 100 submitted starter scores reconcile to five final Sleeper matchups. Standings reconcile to 65 games.",
+  "final_evidence": "All 15 NFL games final. All 140 starter totals reconciled across 70 regular-season matchups. Sleeper confirmed the six playoff teams, both byes and the two opening games.",
   "receipts_count": 4,
   "receipt_layout": "inline",
-  "forecast_updated_at": "2026-12-08T16:29:07.497091+00:00",
-  "forecast_model": "rolling waiver priority",
-  "reader_revision": "week13-design-proof"
+  "forecast_updated_at": "2026-12-15T10:42:36.490176-05:00",
+  "forecast_model": "Current rosters, league scoring and RotoWire projections via Sleeper",
+  "reader_revision": "week14-newspaper",
+  "standings_page": 1,
+  "clinched": 6,
+  "desk": {
+    "headline": "THE LAST",
+    "emphasis": "SIX.",
+    "deck": "Raif scored 190.44 and went home. Farhan won by 3.10 and gets a bye. The six playoff teams and our pick to win it all.",
+    "alt": "Six gloved hands reach for one gold championship ring in the snow.",
+    "cta": "Read Week 14",
+    "lead": 1,
+    "title1": "The eleven points Ivan left on the bench",
+    "page1": 5,
+    "title2": "Kamar scored 156.94 with a zero",
+    "page2": 4
+  }
 }
