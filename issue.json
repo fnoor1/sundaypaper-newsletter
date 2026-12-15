@@ -2,7 +2,7 @@
   "league": "First Take $2026",
   "season": 2026,
   "week": 14,
-  "title": "The Last Six",
+  "title": "Gianni benched the front page",
   "pages": 8,
   "results_final": true,
   "final_evidence": "All 15 NFL games final. All 140 starter totals reconciled across 70 regular-season matchups. Sleeper confirmed the six playoff teams, both byes and the two opening games.",
@@ -10,20 +10,20 @@
   "receipt_layout": "inline",
   "forecast_updated_at": "2026-12-15T10:42:36.490176-05:00",
   "forecast_model": "Current rosters, league scoring and RotoWire projections via Sleeper",
-  "reader_revision": "week14-finale",
+  "reader_revision": "week14-illustrated",
   "standings_page": 1,
   "clinched": 6,
   "desk": {
-    "headline": "THE LAST",
-    "emphasis": "SIX.",
-    "deck": "Raif scored 190.44 and went home. Four farewells, six contenders and a shot at three straight titles.",
-    "alt": "Six gloved hands reach for one gold championship ring in the snow.",
-    "cta": "Read Week 14",
+    "headline": "Gianni benched the",
+    "emphasis": "front page.",
+    "deck": "Jordan Love put Farhan ahead of Ivan for good. He did it from Gianni’s bench. Now Gianni faces the man who traded him Love.",
+    "alt": "Jordan Love conducts with a baton from the snowy Green Bay bench.",
+    "cta": "Read the cover story",
     "lead": 1,
-    "title1": "The eleven points Ivan left on the bench",
-    "page1": 5,
-    "title2": "Kamar scored 156.94 with a zero",
-    "page2": 4
+    "title1": "Rob and Kamar split two games. Now they fight for a shot at Farhan.",
+    "page1": 3,
+    "title2": "Ivan traded Gianni the quarterback who could send him home.",
+    "page2": 5
   },
-  "print_pages": 9
+  "print_pages": 21
 }
