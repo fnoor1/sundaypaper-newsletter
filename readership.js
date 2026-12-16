@@ -13,10 +13,43 @@
   window.paperMetrics = (type, payload) => ({
     ...payload, referrer: '', url: edition ? '/' + edition + '/' : location.pathname
   })
+  const route = location.pathname.replace(/index\.html$/, '').replace(/^\/|\/$/g, '')
+  const page = edition || (['archive','season','six-seats','playoffs','methodology.html'].includes(route)
+    ? route.replace('.html','') : route ? 'other' : 'home')
+  let visit = crypto.randomUUID()
+  try {
+    const key = 'paper-visit'
+    const last = JSON.parse(sessionStorage.getItem(key))
+    if (last && Date.now()-last.at < 1800000 && last.id) visit=last.id
+    sessionStorage.setItem(key, JSON.stringify({at:Date.now(),id:visit}))
+  } catch {}
+  const report = (action,position) => {
+    fetch('https://sunday-paper-desk.fnoor1business.workers.dev/desk', {
+      method:'POST',credentials:'omit',referrerPolicy:'no-referrer',keepalive:true,
+      body:JSON.stringify({visit,page,action,position})
+    }).catch(()=>{})
+  }
+  const names = {'Story viewed':'story','Reading time':'time','Last story reached':'last',
+    'Engaged reader':'engaged','PDF click':'pdf','Film play':'film'}
+  let pending=[]
+  const send = (...args) => {
+    if (pending) { if(pending.length<80) pending.push(args) }
+    else window.umami?.track(...args)
+  }
   script.onload = () => {
-    if (!window.umami) return
-    const track = (event, data = {}) => umami.track(event, {...(edition ? {edition} : {}), ...data})
-    umami.track()
+    const queue=pending
+    pending=null
+    queue.forEach(args=>send(...args))
+  }
+  script.onerror=()=>{pending=null}
+  const track = (event,data={}) => {
+    if (names[event]) report(names[event],data.position)
+    send(event,{...(edition ? {edition} : {}), ...data})
+  }
+  function start() {
+    report('view')
+    send()
+    document.head.append(script)
     document.addEventListener('click', e => {
       const link = e.target.closest('a')
       if (link && /\.pdf$/i.test(link.pathname)) track('PDF click')
@@ -58,5 +91,6 @@
         track('Reading time', {seconds:30})
     }, 1000)
   }
-  document.head.append(script)
+  if (document.prerendering) document.addEventListener('prerenderingchange',start,{once:true})
+  else start()
 })()

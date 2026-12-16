@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; font-src 'self'; script-src 'self'; connect-src 'self' https://sunday-paper-desk.fnoor1business.workers.dev; img-src 'self'; base-uri 'none'; form-action 'none'">
+<title>Publisher’s desk · Sunday Paper</title>
+<link rel="stylesheet" href="desk.css"><script defer src="desk.js"></script></head>
+<body>
+<header><div><a href="/">SUNDAY PAPER<span>.</span></a><small>Publisher’s desk</small><button id="logout" hidden>Sign out</button></div></header>
+<main>
+<section id="lock">
+<div class="front"><img src="/stadium/cover.webp" alt="" id="photo"><small>First Take &nbsp; / &nbsp; League press</small></div>
+<form id="login">
+<small>Private access</small><h1>Publisher’s<br>desk<span>.</span></h1>
+<p>See how far readers got in each issue.</p>
+<label for="password">Publisher password</label>
+<div class="field"><input type="password" name="password" id="password" autocomplete="current-password" required maxlength="128"><button type="button" id="show">Show</button></div>
+<button class="primary" id="enter">Sign in <b>→</b></button>
+<p role="status" id="message"></p>
+</form></section>
+<div id="desk" hidden>
+<div class="top"><div><small id="stamp"></small><h1 tabindex="-1" id="hello">Farhan’s desk<span>.</span></h1></div>
+<div class="filters"><label>Period<select id="period"><option value="1">Today</option><option value="7" selected>Last 7 days</option><option value="28">Last 28 days</option></select></label>
+<button id="refresh">Refresh</button></div></div>
+<p id="notice" role="status"></p>
+<section class="traffic"><div class="lede"><small>Across the site</small><h2 id="visits"></h2><p id="compare"></p></div><div class="chart"><small id="chartTitle"></small><div id="plot"></div><output id="detail"></output></div></section>
+<section class="issue"><div><small>The newspaper</small><h2>Did they keep reading?</h2></div><label>Edition<select id="week"></select></label></section>
+<div class="spread"><a id="cover" href="/latest/"><img alt="" id="art"><strong id="headline"></strong><small>Read issue ↗</small></a>
+<section><p class="verdict" id="take"></p><div id="reach"></div><p id="time"></p></section></div>
+<div class="bottom"><section><small>Inside the issue</small><h2>Stories they saw</h2><p id="explain"></p><ol id="stories"></ol><button id="more" hidden>Show all stories</button></section>
+<section><small>Across the site</small><h2>Where they went</h2><div id="routes"></div><p id="extras"></p></section></div>
+<details><summary>What counts as a read?</summary>
+<p>A visit groups page loads in one browser tab, starting over after 30 minutes between loads or at midnight Eastern. Separate tabs and blocked storage can increase counts. Visits are not a headcount.</p>
+<p>Opening an issue twice counts twice. An engaged open includes at least 30 seconds with a story visible and recent interaction. We count reading in complete 30-second blocks. A story gets one view per open after three seconds near the middle of the screen. Someone can skip straight to the last story.</p>
+<p>PDF clicks show interest, not completed downloads. Film plays include restarts. Direct PDF views, blocked requests, privacy opt-outs and some very short visits are missing. Automated or shared links can add noise.</p>
+<p>Counts start at launch on December 15, 2026. All days use Eastern time and include today so far. Earlier Umami activity stays separate.</p></details>
+</div></main>
+</body></html>
