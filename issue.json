@@ -1,29 +1,65 @@
 {
   "league": "First Take $2026",
   "season": 2026,
-  "week": 14,
-  "title": "Gianni benched the front page",
+  "week": 15,
+  "title": "1.18",
   "pages": 8,
+  "print_pages": 8,
   "results_final": true,
-  "final_evidence": "All 15 NFL games final. All 140 starter totals reconciled across 70 regular-season matchups. Sleeper confirmed the six playoff teams, both byes and the two opening games.",
-  "receipts_count": 5,
-  "receipt_layout": "inline",
-  "forecast_updated_at": "2026-12-15T10:42:36.490176-05:00",
-  "forecast_model": "Current rosters, league scoring and RotoWire projections via Sleeper",
-  "reader_revision": "week14-illustrated",
-  "standings_page": 1,
-  "clinched": 6,
+  "reader_revision": "week15-film-01",
   "desk": {
-    "headline": "Gianni benched the",
-    "emphasis": "front page.",
-    "deck": "Jordan Love put Farhan ahead of Ivan for good. He did it from Gianni’s bench. Now Gianni faces the man who traded him Love.",
-    "alt": "Jordan Love conducts with a baton from the snowy Green Bay bench.",
-    "cta": "Read the cover story",
-    "lead": 1,
-    "title1": "Rob and Kamar split two games. Now they fight for a shot at Farhan.",
+    "headline": "Rob survives by",
+    "emphasis": "1.18.",
+    "deck": "The paper picked Kamar and Ivan. Both are out. Watch the four semifinalists take over the issue.",
+    "alt": "A Kansas City player looking through his white facemask.",
+    "cta": "Watch The Semifinals · 1:59",
+    "lead": 5,
+    "title1": "Ivan’s old quarterback sent him home.",
     "page1": 3,
-    "title2": "Ivan traded Gianni the quarterback who could send him home.",
-    "page2": 5
+    "title2": "The other defense wins, too.",
+    "page2": 2
   },
-  "print_pages": 21
+  "film": {
+    "file": "/2026/week-15/assets/semifinals.mp4",
+    "duration": 119.24,
+    "chapters": [
+      [
+        0,
+        "The margin"
+      ],
+      [
+        14.52,
+        "Farhan"
+      ],
+      [
+        26.8,
+        "Rob"
+      ],
+      [
+        45.58,
+        "Ameed"
+      ],
+      [
+        67.68,
+        "Gianni"
+      ],
+      [
+        84.1,
+        "Giants and Lions"
+      ],
+      [
+        97.36,
+        "Four teams"
+      ],
+      [
+        108.08,
+        "The last word"
+      ]
+    ]
+  },
+  "final_evidence": "All 16 NFL games final. All ten starter totals match the league scores, including both byes. Next matchups follow the fixed bracket.",
+  "standings_page": 4,
+  "clinched": 6,
+  "receipts_count": 2,
+  "receipt_layout": "inline"
 }

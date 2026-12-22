@@ -1,0 +1,65 @@
+{
+  "league": "First Take $2026",
+  "season": 2026,
+  "week": 15,
+  "title": "1.18",
+  "pages": 8,
+  "print_pages": 8,
+  "results_final": true,
+  "reader_revision": "week15-film-01",
+  "desk": {
+    "headline": "Rob survives by",
+    "emphasis": "1.18.",
+    "deck": "The paper picked Kamar and Ivan. Both are out. Watch the four semifinalists take over the issue.",
+    "alt": "A Kansas City player looking through his white facemask.",
+    "cta": "Watch The Semifinals · 1:59",
+    "lead": 5,
+    "title1": "Ivan’s old quarterback sent him home.",
+    "page1": 3,
+    "title2": "The other defense wins, too.",
+    "page2": 2
+  },
+  "film": {
+    "file": "/2026/week-15/assets/semifinals.mp4",
+    "duration": 119.24,
+    "chapters": [
+      [
+        0,
+        "The margin"
+      ],
+      [
+        14.52,
+        "Farhan"
+      ],
+      [
+        26.8,
+        "Rob"
+      ],
+      [
+        45.58,
+        "Ameed"
+      ],
+      [
+        67.68,
+        "Gianni"
+      ],
+      [
+        84.1,
+        "Giants and Lions"
+      ],
+      [
+        97.36,
+        "Four teams"
+      ],
+      [
+        108.08,
+        "The last word"
+      ]
+    ]
+  },
+  "final_evidence": "All 16 NFL games final. All ten starter totals match the league scores, including both byes. Next matchups follow the fixed bracket.",
+  "standings_page": 4,
+  "clinched": 6,
+  "receipts_count": 2,
+  "receipt_layout": "inline"
+}
