@@ -22,7 +22,7 @@ function launch(t){
  const id=++request
  returnButton.hidden=true
  $('.fallback').hidden=true
- if(!film.getAttribute('src'))film.src=playURL
+ if(!film.getAttribute('src')){if(film.dataset.poster)film.poster=film.dataset.poster;film.src=playURL}
  chapter.selectedIndex=Math.max(0,cuts.filter(s=>s<=t+.03).length-1)
  film.currentTime=t
  if(film.readyState===0)film.addEventListener('loadedmetadata',()=>{
